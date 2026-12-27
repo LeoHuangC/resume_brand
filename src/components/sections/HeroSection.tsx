@@ -125,7 +125,7 @@ export default function HeroSection() {
                   className="block text-[clamp(3.5rem,10vw,7.5rem)] text-fg"
                   style={{ letterSpacing: "-0.03em" }}
                 >
-                  FULL STACK
+                  AI AGENT
                 </span>
                 <span
                   className="block text-[clamp(3.5rem,10vw,7.5rem)] text-(--accent)"

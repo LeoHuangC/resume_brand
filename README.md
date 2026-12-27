@@ -175,7 +175,7 @@ Deploy to Vercel with one click:
 ## Contact
 
 - Email: leo56029132@gmail.com
-- GitHub: [leo-play-code](https://github.com/leo-play-code)
+- GitHub: [LeoHuangC](https://github.com/LeoHuangC)
 
 ---
 
@@ -346,4 +346,4 @@ resume_brand/
 ## 聯絡
 
 - Email: leo56029132@gmail.com
-- GitHub: [leo-play-code](https://github.com/leo-play-code)
+- GitHub: [LeoHuangC](https://github.com/LeoHuangC)
