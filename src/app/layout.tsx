@@ -21,7 +21,7 @@ const ibmPlexMono = IBM_Plex_Mono({
 });
 
 export const metadata: Metadata = {
-  title: `${siteConfig.ownerName} — Full Stack Engineer`,
+  title: `${siteConfig.ownerName} — AI Agent Engineer`,
   description: siteConfig.metaDescription,
   metadataBase: new URL(siteConfig.siteUrl),
   icons: {

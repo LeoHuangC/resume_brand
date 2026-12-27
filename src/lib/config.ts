@@ -13,7 +13,7 @@ export const siteConfig = {
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL ?? "https://yoursite.com",
   metaDescription:
     process.env.NEXT_PUBLIC_META_DESCRIPTION ??
-    "Personal portfolio of a Full Stack Engineer specializing in AI tools, web applications, and open source projects.",
+    "Personal portfolio of an AI Agent Engineer specializing in AI tools, web applications, and open source projects.",
   social: {
     github:
       process.env.NEXT_PUBLIC_GITHUB_URL ?? "https://github.com/yourusername",

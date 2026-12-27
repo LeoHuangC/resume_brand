@@ -8,7 +8,7 @@
   "hero": {
     "greeting": "Hello, I'm",
     "name": "Huang Chien Hung",
-    "roles": ["Full Stack Engineer", "AI Tools Builder", "Open Source Contributor"],
+    "roles": ["AI Agent Engineer", "Full Stack Engineer", "AI Tools Builder", "Open Source Contributor"],
     "tagline": "I build tools for the web and AI. Passionate about creating impactful products and beautiful, performant experiences.",
     "cta_projects": "View Projects",
     "cta_contact": "Contact Me",
